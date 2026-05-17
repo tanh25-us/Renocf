@@ -1,0 +1,8 @@
+{
+  "name": "Reno Coffee Management System",
+  "description": "Hệ thống quản lý chuỗi cửa hàng cà phê Reno Coffee chuyên nghiệp, kết hợp phong cách Reno và Starbucks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
